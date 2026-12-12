@@ -16,7 +16,6 @@ Portafolio web responsive y accesible de **Manuel Alejandro Gaon Calambas**, est
 
 ### Portafolio Personal
 
-- Información académica y profesional.
 - Tarjetas interactivas con volteo mediante *hover*, clic y teclado.
 - Enlaces a correo, LinkedIn, GitHub, proyectos y FreelanceFlow.
 - Diseño responsive y estilos oscuros.
