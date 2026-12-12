@@ -69,7 +69,6 @@ proyecto/
 ├── proyectos.html         Página de proyectos; tarjeta FreelanceFlow Full-Stack
 ├── textura.css            Estilos del portafolio y proyectos
 ├── script.js              Interacción de tarjetas
-├── cv.html                Hoja de vida (versión imprimible)
 ├── capturas/              Capturas del sitio para el README
 ├── favicon.svg            Favicon
 ├── README.md
