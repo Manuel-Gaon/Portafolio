@@ -2,7 +2,7 @@
 
 Portafolio web responsive y accesible de **Manuel Alejandro Gaon Calambas**, estudiante de **Ingeniería de Sistemas en Unicomfacauca**. Incluye información personal, proyectos, stack tecnológico, contacto y **FreelanceFlow**.
 
-**Sitio publicado:** [manuel-gaon.github.io/portafolio](https://manuel-gaon.github.io/portafolio/)  
+**Sitio publicado:** [manuel-gaon.github.io/Portafolio](https://manuel-gaon.github.io/Portafolio/)  
 **GitHub:** [@Manuel-Gaon](https://github.com/Manuel-Gaon)  
 **LinkedIn:** [Manuel Gaon](https://www.linkedin.com/in/manuel-gaon-653183394/)  
 **Correo:** [manuelgaon4@gmail.com](mailto:manuelgaon4@gmail.com)
@@ -105,7 +105,7 @@ npx serve .
 URL para el repositorio `Manuel-Gaon/portafolio`:
 
 ```text
-https://manuel-gaon.github.io/portafolio/
+https://manuel-gaon.github.io/Portafolio/
 ```
 
 ## Validación
