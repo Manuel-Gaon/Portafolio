@@ -74,7 +74,7 @@ body {
 .card:hover,
 .card:focus-within,
 .card.is-flipped {
-    transform: translateY(-6px) rotateY(180deg);
+    transform: rotateY(180deg);
 }
 
 .card:focus-visible {
