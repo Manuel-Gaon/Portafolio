@@ -17,44 +17,54 @@ Portafolio web responsive y accesible de **Manuel Alejandro Gaon Calambas**, est
 - Diseño responsive y estilos oscuros.
 - Metadatos, favicon, accesibilidad y movimiento reducido.
 
-### FreelanceFlow
+### FreelanceFlow Full-Stack
 
-Aplicación web incluida en `freelanceflow.html`, sin backend.
+Aplicación full-stack separada en `../freelanceflow-fullstack`. Requiere **Node.js 22**; no forma parte del sitio estático de GitHub Pages. La tarjeta de `proyectos.html` abre `http://localhost:3000`.
 
 Funciones:
 
+- Cuentas, inicio/cierre de sesión y datos separados por usuario.
 - Crear, ver, editar y eliminar proyectos.
 - Buscar por nombre o cliente.
-- Filtrar por estado y prioridad.
-- Validar formularios.
-- Dashboard por estados.
+- Filtrar por estado y prioridad; ordenar y paginar.
+- Validar formularios en frontend y backend; fechas límite no pasadas.
+- Dashboard por estados, proyectos vencidos y próximos.
 - Registrar cliente, resumen, fecha límite, prioridad y stack tecnológico.
-- Consultar detalle.
-- Persistir datos con `localStorage`.
-- Proteger contenido contra inyección XSS.
+- Consultar detalle, timestamps y versión.
+- Persistir datos con **SQLite**; sincronizar entre dispositivos y pestañas.
+- Exportar e importar JSON, incluido backup del FreelanceFlow original.
+- Proteger contra inyección XSS, inyección SQL, CSRF y acceso ajeno.
 - Navegación accesible, responsive y con `prefers-reduced-motion`.
 
+Ejecutar FreelanceFlow Full-Stack:
+
+```powershell
+cd ..\freelanceflow-fullstack
+npm install
+npm start
+```
+
+Abre `http://localhost:3000`. La documentación completa está en `../freelanceflow-fullstack/README.md`.
+
 ## Tecnologías
+
+**Portafolio original:**
 
 - HTML5
 - CSS3
 - JavaScript ES2022
-- `localStorage`
 - SVG
 
-No se utilizan frameworks, dependencias de ejecución ni servicios externos.
+No requiere frameworks ni dependencias de ejecución. **FreelanceFlow Full-Stack** es un proyecto separado con Node.js, Express, SQLite, API REST y testing; no altera la parte estática del portafolio.
 
 ## Estructura
 
 ```text
 proyecto/
 ├── index.html             Portafolio principal
-├── proyectos.html         Página de proyectos
-├── freelanceflow.html     FreelanceFlow
+├── proyectos.html         Página de proyectos; tarjeta FreelanceFlow Full-Stack
 ├── textura.css            Estilos del portafolio y proyectos
-├── freelanceflow.css      Estilos de FreelanceFlow
 ├── script.js              Interacción de tarjetas
-├── freelanceflow.js       Lógica de FreelanceFlow
 ├── black.jpg              Imagen de portada
 ├── favicon.svg            Favicon
 ├── README.md
@@ -103,12 +113,19 @@ https://manuel-gaon.github.io/portafolio/
 Puedes ejecutar con Node.js:
 
 ```powershell
-npx html-validate index.html proyectos.html freelanceflow.html
+npx html-validate index.html proyectos.html
 node --check script.js
-node --check freelanceflow.js
 ```
 
-El proyecto no incluye credenciales, claves, información de pago ni datos privados. Los datos de FreelanceFlow se guardan únicamente en el navegador del usuario; no se comparten entre dispositivos.
+FreelanceFlow Full-Stack:
+
+```powershell
+cd ..\freelanceflow-fullstack
+npm test
+npm run check
+```
+
+El proyecto no incluye credenciales, claves, información de pago ni datos privados. El portafolio no requiere backend. Los datos de FreelanceFlow Full-Stack se guardan por usuario en SQLite en el servidor; no se reutilizan los datos anteriores de `localStorage` salvo que el usuario los exporte e importe.
 
 ## Datos de contacto
 
