@@ -24,7 +24,7 @@ Portafolio web responsive y accesible de **Manuel Alejandro Gaon Calambas**, est
 
 ### FreelanceFlow Full-Stack
 
-Aplicación full-stack separada en `../freelanceflow-fullstack`. Requiere **Node.js 22**; no forma parte del sitio estático de GitHub Pages. La tarjeta de `proyectos.html` abre `http://localhost:3000`.
+Aplicación full-stack separada en `../freelanceflow-fullstack`. Requiere **Node.js 22**; no forma parte del sitio estático de GitHub Pages. La tarjeta de `proyectos.html` abre la demo online: [freelanceflow-fullstack.onrender.com](https://freelanceflow-fullstack.onrender.com).
 
 Funciones:
 
