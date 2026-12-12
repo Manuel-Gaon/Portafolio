@@ -252,9 +252,14 @@ body {
 
 .card-actions {
     display: flex;
-    flex-wrap: wrap;
+    flex-wrap: nowrap;
     justify-content: center;
     gap: 8px;
+}
+
+.card-actions .card-button {
+    padding: 8px 12px;
+    font-size: 0.85rem;
 }
 
 .contact-list,
@@ -320,6 +325,10 @@ body {
     .card-content {
         max-width: 260px;
         padding-inline: 16px;
+    }
+
+    .card-actions {
+        flex-wrap: wrap;
     }
 }
 
