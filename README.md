@@ -71,7 +71,6 @@ proyecto/
 ├── textura.css            Estilos del portafolio y proyectos
 ├── script.js              Interacción de tarjetas
 ├── cv.html                Hoja de vida (versión imprimible)
-├── cv.pdf                 Hoja de vida en PDF
 ├── capturas/              Capturas del sitio para el README
 ├── favicon.svg            Favicon
 ├── README.md
