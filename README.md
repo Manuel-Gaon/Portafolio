@@ -73,7 +73,6 @@ proyecto/
 ├── cv.html                Hoja de vida (versión imprimible)
 ├── cv.pdf                 Hoja de vida en PDF
 ├── capturas/              Capturas del sitio para el README
-├── black.jpg              Imagen de portada
 ├── favicon.svg            Favicon
 ├── README.md
 └── .gitignore
