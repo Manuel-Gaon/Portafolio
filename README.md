@@ -7,6 +7,11 @@ Portafolio web responsive y accesible de **Manuel Alejandro Gaon Calambas**, est
 **LinkedIn:** [Manuel Gaon](https://www.linkedin.com/in/manuel-gaon-653183394/)  
 **Correo:** [manuelgaon4@gmail.com](mailto:manuelgaon4@gmail.com)
 
+## Capturas
+
+![Portafolio](capturas/portafolio.png)
+![Proyectos](capturas/proyectos.png)
+
 ## Proyectos
 
 ### Portafolio Personal
@@ -65,6 +70,9 @@ proyecto/
 ├── proyectos.html         Página de proyectos; tarjeta FreelanceFlow Full-Stack
 ├── textura.css            Estilos del portafolio y proyectos
 ├── script.js              Interacción de tarjetas
+├── cv.html                Hoja de vida (versión imprimible)
+├── cv.pdf                 Hoja de vida en PDF
+├── capturas/              Capturas del sitio para el README
 ├── black.jpg              Imagen de portada
 ├── favicon.svg            Favicon
 ├── README.md

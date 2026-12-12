@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manuel Alejandro Gaon Calambas — Hoja de vida</title>
+    <style>
+        @page { size: A4; margin: 14mm; }
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            font-family: "Segoe UI", Roboto, Arial, sans-serif;
+            color: #111827;
+            line-height: 1.5;
+        }
+        header { border-bottom: 3px solid #0f766e; padding-bottom: 12px; margin-bottom: 6px; }
+        h1 { margin: 0 0 2px; font-size: 26px; }
+        .role { margin: 0 0 8px; color: #0f766e; font-weight: 700; }
+        .contact { font-size: 13px; color: #374151; display: flex; flex-wrap: wrap; gap: 4px 14px; }
+        .contact a { color: #0f766e; text-decoration: none; }
+        h2 {
+            margin: 18px 0 8px;
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: #0f766e;
+        }
+        p { margin: 0; font-size: 13px; }
+        .item { margin-bottom: 10px; }
+        .item h3 { margin: 0; font-size: 14px; }
+        .item .meta { margin: 0 0 4px; font-size: 12px; color: #6b7280; }
+        ul { margin: 4px 0 0 18px; padding: 0; font-size: 13px; }
+        .skills { display: flex; flex-wrap: wrap; gap: 6px; }
+        .skills span {
+            border: 1px solid #d1d5db;
+            border-radius: 999px;
+            padding: 3px 10px;
+            font-size: 12px;
+        }
+        @media print {
+            a { color: inherit; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Manuel Alejandro Gaon Calambas</h1>
+        <p class="role">Estudiante de Ingeniería de Sistemas · Desarrollador web full-stack</p>
+        <div class="contact">
+            <a href="mailto:manuelgaon4@gmail.com">manuelgaon4@gmail.com</a>
+            <a href="https://www.linkedin.com/in/manuel-gaon-653183394/">LinkedIn</a>
+            <a href="https://github.com/Manuel-Gaon">github.com/Manuel-Gaon</a>
+            <a href="https://manuel-gaon.github.io/Portafolio/">manuel-gaon.github.io/Portafolio</a>
+        </div>
+    </header>
+
+    <h2>Perfil</h2>
+    <p>
+        Estudiante de Ingeniería de Sistemas en Unicomfacauca (cuarto semestre), enfocado
+        en desarrollo web full-stack con JavaScript, Node.js y SQLite. Construyo interfaces
+        accesibles y APIs con bases de datos. Busco prácticas o mi primer empleo como
+        desarrollador.
+    </p>
+
+    <h2>Educación</h2>
+    <div class="item">
+        <h3>Ingeniería de Sistemas</h3>
+        <p class="meta">Unicomfacauca · 2024 – actualidad · Cuarto semestre completado</p>
+    </div>
+
+    <h2>Habilidades técnicas</h2>
+    <div class="skills">
+        <span>HTML5</span>
+        <span>CSS3</span>
+        <span>JavaScript</span>
+        <span>Node.js</span>
+        <span>Express</span>
+        <span>SQLite</span>
+        <span>REST API</span>
+        <span>Git y GitHub</span>
+    </div>
+
+    <h2>Proyectos</h2>
+    <div class="item">
+        <h3>Portafolio personal</h3>
+        <p class="meta">HTML5, CSS3, JavaScript · GitHub Pages</p>
+        <ul>
+            <li>Sitio responsive y accesible con tarjetas interactivas (hover, clic y teclado).</li>
+            <li>Metadatos Open Graph, favicon y soporte de movimiento reducido.</li>
+            <li>Publicado en https://manuel-gaon.github.io/Portafolio/</li>
+        </ul>
+    </div>
+    <div class="item">
+        <h3>FreelanceFlow Full-Stack</h3>
+        <p class="meta">Node.js, Express, SQLite, API REST · GitHub</p>
+        <ul>
+            <li>Gestión de proyectos freelance con cuentas de usuario y datos separados por usuario.</li>
+            <li>CRUD, búsqueda, filtros, ordenación, paginación y dashboard.</li>
+            <li>Seguridad: contraseñas con scrypt, sesiones, CSRF, consultas preparadas y prevención de XSS.</li>
+            <li>Tests automatizados y flujo de integración continua (CI).</li>
+        </ul>
+    </div>
+</body>
+</html>

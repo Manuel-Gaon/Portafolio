@@ -172,6 +172,13 @@ body {
     outline-offset: 4px;
 }
 
+.card-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+}
+
 .contact-list,
 .stack-list {
     list-style: none;
