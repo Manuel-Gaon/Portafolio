@@ -29,6 +29,10 @@ body {
     max-width: 744px;
 }
 
+.card-slot {
+    perspective: 3000px;
+}
+
 .back-link {
     display: inline-block;
     margin-top: 24px;
@@ -58,9 +62,9 @@ body {
     animation: card-in 0.6s ease both;
 }
 
-.card:nth-child(2) { animation-delay: 0.08s; }
-.card:nth-child(3) { animation-delay: 0.16s; }
-.card:nth-child(4) { animation-delay: 0.24s; }
+.card-slot:nth-child(2) .card { animation-delay: 0.08s; }
+.card-slot:nth-child(3) .card { animation-delay: 0.16s; }
+.card-slot:nth-child(4) .card { animation-delay: 0.24s; }
 
 @keyframes card-in {
     from {
@@ -71,7 +75,7 @@ body {
     }
 }
 
-.card:hover,
+.card-slot:hover .card,
 .card:focus-within,
 .card.is-flipped {
     transform: rotateY(180deg);
@@ -96,8 +100,8 @@ body {
     transition: box-shadow 0.4s ease;
 }
 
-.card:hover .front-page,
-.card:hover .back-page,
+.card-slot:hover .card .front-page,
+.card-slot:hover .card .back-page,
 .card:focus-within .front-page,
 .card:focus-within .back-page {
     box-shadow:
