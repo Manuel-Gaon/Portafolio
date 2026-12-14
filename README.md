@@ -1,6 +1,6 @@
 # Portafolio — Manuel Alejandro Gaon Calambas
 
-Portafolio web responsive y accesible de **Manuel Alejandro Gaon Calambas**, estudiante de **Ingeniería de Sistemas en Unicomfacauca**. Incluye información personal, proyectos, stack tecnológico, contacto y **FreelanceFlow**.
+Portafolio web responsive y accesible de **Manuel Alejandro Gaon Calambas**, estudiante de **Ingeniería de Sistemas en Unicomfacauca**. Incluye información personal, proyectos, stack tecnológico y contacto, con enlaces a **FreelanceFlow Full-Stack**.
 
 **Sitio publicado:** [manuel-gaon.github.io/Portafolio](https://manuel-gaon.github.io/Portafolio/)  
 **GitHub:** [@Manuel-Gaon](https://github.com/Manuel-Gaon)  
@@ -17,7 +17,7 @@ Portafolio web responsive y accesible de **Manuel Alejandro Gaon Calambas**, est
 ### Portafolio Personal
 
 - Tarjetas interactivas con volteo mediante *hover*, clic y teclado.
-- Enlaces a correo, LinkedIn, GitHub, proyectos y FreelanceFlow.
+- Enlaces a correo, LinkedIn, GitHub, portafolio publicado y página de proyectos.
 - Diseño responsive y estilos oscuros.
 - Metadatos, favicon, accesibilidad y movimiento reducido.
 
@@ -100,13 +100,17 @@ npx serve .
 
 ## Publicar en GitHub Pages
 
-1. Crea un repositorio público llamado `portafolio`.
+El sitio está publicado desde la rama `main` y la carpeta `/ (root)`. Al hacer `push` a `main`, GitHub Pages reconstruye el sitio automáticamente.
+
+Para replicarlo en otro repositorio:
+
+1. Crea un repositorio público llamado `Portafolio`.
 2. Sube la rama `main` con el contenido de esta carpeta.
 3. En **Settings → Pages**, selecciona **Deploy from a branch**.
 4. Elige la rama `main` y la carpeta `/ (root)`.
 5. Espera a que GitHub Pages publique el sitio.
 
-URL para el repositorio `Manuel-Gaon/portafolio`:
+URL del repositorio `Manuel-Gaon/Portafolio`:
 
 ```text
 https://manuel-gaon.github.io/Portafolio/

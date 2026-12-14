@@ -4,7 +4,6 @@
 
     function setExpanded(card, expanded) {
         card.classList.toggle("is-flipped", expanded);
-        card.setAttribute("aria-expanded", String(expanded));
     }
 
     function toggleCard(card) {
