@@ -5,7 +5,8 @@ Portafolio web responsive y accesible de **Manuel Alejandro Gaon Calambas**, est
 **Sitio publicado:** [manuel-gaon.github.io/Portafolio](https://manuel-gaon.github.io/Portafolio/)  
 **GitHub:** [@Manuel-Gaon](https://github.com/Manuel-Gaon)  
 **LinkedIn:** [Manuel Gaon](https://www.linkedin.com/in/manuel-gaon-653183394/)  
-**Correo:** [manuelgaon4@gmail.com](mailto:manuelgaon4@gmail.com)
+**Correo:** [manuelgaon4@gmail.com](mailto:manuelgaon4@gmail.com)  
+**Currículum (CV):** [cv-manuel-gaon.pdf](cv-manuel-gaon.pdf)
 
 ## Capturas
 
@@ -71,6 +72,7 @@ proyecto/
 ├── script.js              Interacción de tarjetas
 ├── capturas/              Capturas del sitio para el README
 ├── favicon.svg            Favicon
+├── cv-manuel-gaon.pdf     Currículum en PDF
 ├── README.md
 └── .gitignore
 ```

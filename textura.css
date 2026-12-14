@@ -169,6 +169,30 @@ body {
     background: linear-gradient(145deg, rgba(15, 118, 110, 0.85), rgba(17, 24, 39, 0.9));
 }
 
+.project-cover {
+    background-color: #050505;
+    background-repeat: no-repeat;
+    background-position: top center;
+    background-size: cover;
+}
+
+.project-cover--portfolio {
+    background-image:
+        linear-gradient(to top, rgba(2, 6, 23, 0.96) 0%, rgba(2, 6, 23, 0.6) 34%, rgba(2, 6, 23, 0.08) 68%),
+        url("capturas/portafolio-cover.webp");
+}
+
+.project-cover--freelance {
+    background-image:
+        linear-gradient(to top, rgba(2, 6, 23, 0.96) 0%, rgba(2, 6, 23, 0.6) 34%, rgba(2, 6, 23, 0.08) 68%),
+        url("capturas/freelanceflow-dashboard.webp");
+}
+
+.project-cover .card-info {
+    padding-top: 72px;
+    background: linear-gradient(to top, rgba(2, 6, 23, 0.92), transparent);
+}
+
 .card-info {
     width: 100%;
     padding: 24px;
